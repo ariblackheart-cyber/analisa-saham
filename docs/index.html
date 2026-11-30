@@ -412,8 +412,21 @@ async function muatSemua() {
   const tgl = STATE.analisa.map(r => r.tanggal).sort().pop();
   $("#tgl-data").textContent = tgl ? "Data penutupan " + tglID(tgl) : "";
   if (gagal) console.error(gagal.error);
+  STATE.dimuat = Date.now();
   render();
 }
+
+// Aplikasi di HP sering dibiarkan terbuka berhari-hari. Saat dibuka lagi, ambil data terbaru.
+async function segarkan() {
+  if (!STATE.dimuat || Date.now() - STATE.dimuat < 10 * 60 * 1000) return;
+  STATE.dimuat = Date.now();
+  STATE.rek = null; STATE.emas = null; STATE.asing = {};
+  await muatSemua();
+  if (STATE.tab === "rekomendasi") muatRekomendasi();
+  if (STATE.tab === "emas") bukaEmas();
+}
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") segarkan(); });
+window.addEventListener("pageshow", e => { if (e.persisted) segarkan(); });
 
 // posisi dihitung sama seperti portofolio.py (rata-rata tertimbang, tidak berubah saat jual)
 function hitungPosisi(trx) {

@@ -2,8 +2,14 @@ name: Analisa harian
 
 on:
   schedule:
-    # Senin–Jumat 10:15 UTC = 17:15 WIB / 18:15 WITA, setelah bursa tutup (16:00 WIB)
+    # Jadwal GitHub sering terlambat atau terlewat, jadi dicoba beberapa kali.
+    # perlu_analisa.py melewati run berikutnya jika analisa hari itu sudah selesai.
+    # Senin–Jumat 17:15, 18:45, 20:15, 22:45 WIB, plus 06:15 WIB pagi berikutnya.
     - cron: "15 10 * * 1-5"
+    - cron: "45 11 * * 1-5"
+    - cron: "15 13 * * 1-5"
+    - cron: "45 15 * * 1-5"
+    - cron: "15 23 * * 0-4"
   workflow_dispatch:
     inputs:
       kode:
@@ -14,21 +20,38 @@ on:
 permissions:
   contents: write
 
+# Jangan jalankan dua analisa bersamaan (bisa bentrok saat push).
+concurrency:
+  group: analisa-harian
+  cancel-in-progress: false
+
 jobs:
   analisa:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
+      - name: Cek perlu analisa
+        id: cek
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "jalan=$(python3 perlu_analisa.py)" >> "$GITHUB_OUTPUT"
+          else
+            echo "jalan=ya" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.cek.outputs.jalan == 'ya'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Install
+        if: steps.cek.outputs.jalan == 'ya'
         run: pip install -r requirements.txt
 
       - name: Jalankan analisa
+        if: steps.cek.outputs.jalan == 'ya'
         env:
           # Opsional. Jika secret ini diisi, watchlist dan transaksi dibaca dari Supabase
           # dan hasil analisa disimpan ke sana. Jika kosong, memakai saham.txt dan transaksi.csv.
@@ -37,6 +60,7 @@ jobs:
         run: python analisa.py ${{ github.event.inputs.kode }}
 
       - name: Pindai rekomendasi
+        if: steps.cek.outputs.jalan == 'ya'
         # Tidak menggagalkan workflow; analisa watchlist tetap tersimpan walau pemindaian gagal.
         continue-on-error: true
         env:
@@ -45,6 +69,7 @@ jobs:
         run: python screener.py
 
       - name: Analisa emas
+        if: steps.cek.outputs.jalan == 'ya'
         # Tidak menggagalkan workflow; analisa saham tetap tersimpan walau data emas gagal.
         continue-on-error: true
         env:
@@ -53,13 +78,16 @@ jobs:
         run: python emas.py
 
       - name: Simpan hasil ke repo
+        if: steps.cek.outputs.jalan == 'ya'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "${{ github.event.inputs.kode }}" ]; then python perlu_analisa.py --tandai; fi
           git add reports charts README.md
           if git diff --cached --quiet; then
             echo "Tidak ada perubahan."
           else
             git commit -m "Analisa harian $(date -u +%Y-%m-%d)"
+            git pull --rebase
             git push
           fi
