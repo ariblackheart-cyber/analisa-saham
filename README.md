@@ -9,11 +9,7 @@ Analisa teknikal otomatis untuk saham Bursa Efek Indonesia. Setiap hari bursa, G
 <!-- RINGKASAN:START -->
 | Saham | Tanggal | Close | Perubahan | Tren | Volume | Stoch | Momentum | Candle | Total | Keputusan | Fundamental |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [ASII](reports/ASII/latest.md) | 2026-11-30 | 5.750 | +0.00% | 10.0 | 7.0 | 5.8 | 9.5 | 5.5 | **7.8** | 🟢 BELI | 8.5 Kuat |
-| [BRIS](reports/BRIS/latest.md) | 2026-11-30 | 1.215 | +1.67% | 7.0 | 5.1 | 8.0 | 7.5 | 5.1 | **6.6** | 🟡 PANTAU | 8.9 Kuat |
-| [BBRI](reports/BBRI/latest.md) | 2026-11-30 | 3.070 | -0.97% | 8.0 | 2.8 | 3.5 | 7.5 | 1.5 | **5.0** | ⚪ TUNGGU | 9.0 Kuat |
-| [RAJA](reports/RAJA/latest.md) | 2026-11-30 | 440 | +0.92% | 4.0 | 5.5 | 4.2 | 6.0 | 5.0 | **4.9** | ⚪ TUNGGU | 8.2 Kuat |
-| [AALI](reports/AALI/latest.md) | 2026-11-30 | 9.325 | -1.32% | 3.0 | 2.5 | 6.5 | 3.0 | 4.8 | **3.9** | 🔴 HINDARI | 10.0 Kuat |
+| [PWON](reports/PWON/latest.md) | 2026-11-30 | 338 | +8.33% | 10.0 | 9.4 | 5.8 | 7.5 | 6.3 | **8.0** | 🟢 BELI | 7.0 Kuat |
 <!-- RINGKASAN:END -->
 
 ## Rekomendasi teknikal
