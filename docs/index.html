@@ -326,7 +326,7 @@ input, select { background: var(--surface-2); border: 1px solid var(--line); bor
       </div>
       <div class="panel">
         <h2>Daftar saham dipantau</h2>
-        <p class="small muted" style="margin:0 0 10px">Saham baru dianalisa mulai run berikutnya (setiap hari bursa pukul 18.15 WITA).</p>
+        <p class="small muted" style="margin:0 0 10px">Saham baru langsung dianalisa dari data penutupan terakhir (±2 menit), lalu diperbarui setiap hari bursa pukul 18.15 WITA.</p>
         <form class="f" id="f-watch">
           <label>Kode saham<input name="kode" required maxlength="6" placeholder="BBCA" autocapitalize="characters"></label>
           <label style="align-self:end"><button class="btn" type="submit">Tambahkan</button></label>
@@ -587,7 +587,14 @@ function renderRingkasan() {
   el.querySelectorAll(".saham").forEach(b => b.addEventListener("click", () => bukaDetail(b.dataset.kode)));
   saringCari();
   const tunggu = STATE.watch.filter(w => w.aktif && !STATE.analisa.some(a => a.kode === w.kode));
-  $("#menunggu").innerHTML = tunggu.length ? `<p class="small muted" style="margin:0">Menunggu analisa berikutnya (hari bursa pukul 18.15 WITA): <b>${tunggu.map(w => esc(w.kode)).join(", ")}</b></p>` : "";
+  STATE.sedang ||= {};
+  $("#menunggu").innerHTML = tunggu.map(w => {
+    const k = esc(w.kode), s = STATE.sedang[w.kode];
+    return `<div class="panel" style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px">
+      <div><b>${k}</b><div class="small muted">${s?.err ? esc(s.err) : s ? "Sedang dianalisa, hasil muncul ±2 menit…" : "Belum dianalisa"}</div></div>
+      ${s && !s.err ? "" : `<button class="btn" type="button" data-analisa="${k}">Analisa sekarang</button>`}</div>`;
+  }).join("");
+  $("#menunggu").querySelectorAll("[data-analisa]").forEach(b => b.onclick = () => mintaAnalisa(b.dataset.analisa));
 }
 
 // Alasan singkat dari rincian poin: apa yang paling menekan dan paling menahan nilai.
@@ -1076,6 +1083,30 @@ function renderCatat() {
   }));
 }
 
+// Jalankan analisa satu saham sekarang lewat Edge Function (memicu workflow GitHub), lalu tunggu hasilnya.
+async function mintaAnalisa(kode) {
+  STATE.sedang ||= {};
+  STATE.sedang[kode] = { mulai: Date.now() };
+  renderRingkasan();
+  const { error } = await sb.functions.invoke("analisa-sekarang", { body: { kode } });
+  if (error) {
+    let pesan = error.message;
+    try { pesan = (await error.context.json()).error || pesan; } catch {}
+    STATE.sedang[kode] = { err: "Gagal memulai analisa: " + pesan };
+    return renderRingkasan();
+  }
+  const cek = async () => {
+    await muatSemua();
+    if (STATE.analisa.some(a => a.kode === kode)) { delete STATE.sedang[kode]; return renderRingkasan(); }
+    if (Date.now() - STATE.sedang[kode].mulai > 8 * 60 * 1000) {
+      STATE.sedang[kode] = { err: "Analisa belum selesai. Coba muat ulang beberapa menit lagi." };
+      return renderRingkasan();
+    }
+    setTimeout(cek, 30 * 1000);
+  };
+  setTimeout(cek, 60 * 1000);
+}
+
 async function hapusPantauan(kode) {
   const p = hitungPosisi(STATE.trx).find(x => x.kode === kode && x.lembar > 0);
   const tanya = p
@@ -1136,7 +1167,9 @@ fTrx.addEventListener("submit", async e => {
   if (error) { msg.className = "msg full err"; msg.textContent = "Gagal menyimpan: " + error.message; return; }
   msg.className = "msg full";
   msg.textContent = `Tersimpan: ${row.aksi} ${row.lot} lot ${row.kode} di ${fmt(row.harga)}.`;
+  const baru = !STATE.watch.some(w => w.kode === row.kode) && !STATE.analisa.some(a => a.kode === row.kode);
   if (!STATE.watch.some(w => w.kode === row.kode)) await sb.from("saham_watchlist").insert({ kode: row.kode });
+  if (baru) mintaAnalisa(row.kode);
   fTrx.lot.value = ""; fTrx.harga.value = "";
   await muatSemua();
   infoLot();
@@ -1149,6 +1182,7 @@ $("#f-watch").addEventListener("submit", async e => {
   const { error } = await sb.from("saham_watchlist").upsert({ kode, aktif: true });
   if (error) return alert("Gagal menyimpan: " + error.message);
   e.target.reset(); await muatSemua();
+  if (!STATE.analisa.some(a => a.kode === kode)) mintaAnalisa(kode);
 });
 
 // ---------------------------------------------------------------- berita

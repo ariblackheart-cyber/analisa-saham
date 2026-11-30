@@ -60,7 +60,8 @@ jobs:
         run: python analisa.py ${{ github.event.inputs.kode }}
 
       - name: Pindai rekomendasi
-        if: steps.cek.outputs.jalan == 'ya'
+        # Dilewati saat hanya menganalisa saham tertentu (mis. dari tombol Analisa sekarang).
+        if: steps.cek.outputs.jalan == 'ya' && github.event.inputs.kode == ''
         # Tidak menggagalkan workflow; analisa watchlist tetap tersimpan walau pemindaian gagal.
         continue-on-error: true
         env:
@@ -69,7 +70,7 @@ jobs:
         run: python screener.py
 
       - name: Analisa emas
-        if: steps.cek.outputs.jalan == 'ya'
+        if: steps.cek.outputs.jalan == 'ya' && github.event.inputs.kode == ''
         # Tidak menggagalkan workflow; analisa saham tetap tersimpan walau data emas gagal.
         continue-on-error: true
         env:
