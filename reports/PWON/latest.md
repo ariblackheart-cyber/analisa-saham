@@ -1,4 +1,4 @@
-# Analisa harian PWON — 2026-11-30
+# Analisa harian PWON — 2026-12-01
 
 ![grafik](../../charts/PWON/latest.png)
 
@@ -6,68 +6,68 @@
 
 | Open | High | Low | Close | Perubahan | Volume |
 |---|---|---|---|---|---|
-| 312 | 338 | 308 | **338** | +26 (+8.33%) | 128.629.700 |
+| 328 | 332 | 324 | **324** | -14 (-4.14%) | 55.478.100 |
 
-### 🟢 Keputusan teknikal: **BELI** — nilai total **8.0/10**
+### ⚪ Keputusan teknikal: **TUNGGU** — nilai total **5.2/10**
 
-Mayoritas indikator searah naik dan tren mendukung.
+Sinyal campur aduk. Belum ada alasan teknikal yang jelas untuk masuk.
 
 | Aspek | Nilai | |
 |---|---|---|
 | Tren | **10.0**/10 | `██████████` |
-| Volume | **9.4**/10 | `█████████░` |
-| Stochastic | **5.8**/10 | `██████░░░░` |
+| Volume | **4.3**/10 | `████░░░░░░` |
+| Stochastic | **0.5**/10 | `░░░░░░░░░░` |
 | Momentum | **7.5**/10 | `████████░░` |
-| Candle | **6.3**/10 | `██████░░░░` |
+| Candle | **1.8**/10 | `██░░░░░░░░` |
 
 **Level harga (otomatis):**
 
 - Support 20 hari: 250 · Resistance 20 hari: 338
 - Batas rugi (stop loss): 250 (di bawah support atau −5%)
-- Target 1: 338 · Target 2: 324
-- Rasio untung : rugi ke target 1 = 0.00 : 1 (kurang menarik, idealnya ≥ 1,5)
+- Target 1: 338 · Target 2: 330
+- Rasio untung : rugi ke target 1 = 0.19 : 1 (kurang menarik, idealnya ≥ 1,5)
 
 ## 1. Candlestick
 
-Candle hijau (ditutup naik). Badan 87% dari rentang hari ini, sumbu atas 0%, sumbu bawah 13%.
+Candle merah (ditutup turun). Badan 50% dari rentang hari ini, sumbu atas 50%, sumbu bawah 0%.
 
-- Tidak ada pola candle khusus yang terdeteksi.
+- 🔴 **Harami** — Badan kecil berada di dalam badan besar sebelumnya: momentum sebelumnya melemah.
 
 ## 2. Volume
 
-- Volume hari ini 128.629.700 lembar, rata-rata 20 hari 43.332.240 (**2.97x** rata-rata).
-- Volume tinggi saat harga naik: kenaikan didukung minat beli yang kuat.
-- 5 hari terakhir: volume candle hijau 86%, candle merah 14%.
+- Volume hari ini 55.478.100 lembar, rata-rata 20 hari 43.439.385 (**1.28x** rata-rata).
+- Volume normal.
+- 5 hari terakhir: volume candle hijau 65%, candle merah 35%.
 
 ## 3. Stochastic & Stoch RSI
 
-- Stochastic (14,3,3): %K 100.0, %D 97.0, zona **jenuh beli (overbought)**.
-- Stoch RSI (14,14,3,3): K 100.0, D 98.5, zona **overbought**.
-- Stoch RSI K memotong D ke atas: momentum mulai menguat.
+- Stochastic (14,3,3): %K 93.7, %D 96.6, zona **jenuh beli (overbought)**.
+- %K memotong %D ke bawah di area overbought: sinyal koreksi.
+- Stoch RSI (14,14,3,3): K 87.3, D 95.0, zona **overbought**.
+- Stoch RSI K memotong D ke bawah: momentum mulai melemah.
 
 ## 4. Tren (Moving Average)
 
-Tren jangka pendek: **naik** (MA20 berubah 7 dalam 5 hari).
-- Harga di atas MA5 (312).
-- Harga di atas MA20 (280).
+Tren jangka pendek: **naik** (MA20 berubah 10 dalam 5 hari).
+- Harga di atas MA5 (316).
+- Harga di atas MA20 (283).
 - Harga di atas MA100 (271).
 
 ## 5. Bollinger Bands
 
-- Bollinger (20,2): atas 324, tengah 280, bawah 235. Posisi harga 115% dari pita bawah ke atas, lebar pita 31.8%.
-- Harga menyentuh / menembus pita atas: jenuh beli, tapi bisa juga tanda tren naik kuat.
+- Bollinger (20,2): atas 330, tengah 283, bawah 236. Posisi harga 93% dari pita bawah ke atas, lebar pita 33.2%.
 
 ## 6. MACD & RSI
 
-- MACD (12,26,9): garis 12.09, sinyal 6.11, histogram 5.99.
-- Histogram membaik dibanding kemarin: tekanan turun berkurang / tekanan naik bertambah.
-- RSI (14): 78.9 — overbought.
+- MACD (12,26,9): garis 13.24, sinyal 7.53, histogram 5.71.
+- Histogram memburuk dibanding kemarin.
+- RSI (14): 68.3.
 
 ## 7. Support & Resistance
 
 - Support 20 hari (low terendah): 250.
 - Resistance 20 hari (high tertinggi): 338.
-- Resistance terdekat lain: MA20 280, MA100 271.
+- Resistance terdekat lain: MA20 283, MA100 271.
 
 ## 8. Fundamental (laporan keuangan)
 
@@ -75,7 +75,7 @@ Tren jangka pendek: **naik** (MA20 berubah 7 dalam 5 hari).
 
 | PER | PBV | ROE | DER | Margin laba | Pendapatan YoY | Laba YoY | Kapitalisasi |
 |---|---|---|---|---|---|---|---|
-| 7.5 | 0.70 | 9.0% | 0.22x | 28.0% | 0.9% | -53.6% | 16.28 T |
+| 7.8 | 0.67 | 9.0% | 0.22x | 28.0% | 0.9% | -53.6% | 15.60 T |
 
 Laporan laba rugi per kuartal (miliar Rp):
 
@@ -89,8 +89,8 @@ Laporan laba rugi per kuartal (miliar Rp):
 
 | Kondisi | Poin |
 |---|---|
-| PER 7.5x: murah | +1.00 |
-| PBV 0.70x: di bawah nilai buku | +0.75 |
+| PER 7.8x: murah | +1.00 |
+| PBV 0.67x: di bawah nilai buku | +0.75 |
 | ROE 9%: cukup | +0.50 |
 | DER 0.22x: utang rendah | +0.75 |
 | Margin laba bersih 28%: sehat | +0.50 |
@@ -112,21 +112,21 @@ Setiap aspek mulai dari **5** (netral), lalu ditambah atau dikurangi poin di baw
 | Harga di atas MA100 | +1.50 |
 | MA20 menanjak dalam 5 hari | +1.00 |
 
-**Volume: 9.4/10** (bobot 20%)
+**Volume: 4.3/10** (bobot 20%)
 
 | Kondisi | Poin |
 |---|---|
-| Harga naik dengan volume 2.97x rata-rata 20 hari | +2.97 |
-| Volume hijau 5 hari 86% (akumulasi vs distribusi) | +1.43 |
+| Harga turun dengan volume 1.28x rata-rata 20 hari | -1.28 |
+| Volume hijau 5 hari 65% (akumulasi vs distribusi) | +0.59 |
 
-**Stochastic: 5.8/10** (bobot 20%)
+**Stochastic: 0.5/10** (bobot 20%)
 
 | Kondisi | Poin |
 |---|---|
-| Stochastic: K di atas D | +0.75 |
-| Stochastic overbought (100): rawan koreksi | -0.75 |
-| Stoch RSI: K memotong D ke atas | +1.50 |
-| Stoch RSI overbought (100): rawan koreksi | -0.75 |
+| Stochastic: K memotong D ke bawah | -1.50 |
+| Stochastic overbought (94): rawan koreksi | -0.75 |
+| Stoch RSI: K memotong D ke bawah | -1.50 |
+| Stoch RSI overbought (87): rawan koreksi | -0.75 |
 
 **Momentum: 7.5/10** (bobot 20%)
 
@@ -134,14 +134,16 @@ Setiap aspek mulai dari **5** (netral), lalu ditambah atau dikurangi poin di baw
 |---|---|
 | MACD di atas garis sinyal | +1.50 |
 | MACD di atas nol | +1.00 |
-| Histogram MACD membaik | +1.00 |
-| RSI 79 overbought | -1.00 |
+| Histogram MACD memburuk | -1.00 |
+| RSI 68 di zona kuat (50–70) | +1.00 |
 
-**Candle: 6.3/10** (bobot 15%)
+**Candle: 1.8/10** (bobot 15%)
 
 | Kondisi | Poin |
 |---|---|
-| Badan candle hijau 87% dari rentang | +1.30 |
+| Badan candle merah 50% dari rentang | -0.75 |
+| Sumbu atas lebih panjang: ada penolakan harga tinggi | -0.50 |
+| Pola Harami | -2.00 |
 
 
 _Laporan ini dibuat otomatis dari aturan teknikal sederhana. Bukan rekomendasi beli atau jual; selalu kombinasikan dengan analisa sendiri dan manajemen risiko._
