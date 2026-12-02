@@ -75,7 +75,7 @@ Tren jangka pendek: **naik** (MA20 berubah 10 dalam 5 hari).
 
 | PER | PBV | ROE | DER | Margin laba | Pendapatan YoY | Laba YoY | Kapitalisasi |
 |---|---|---|---|---|---|---|---|
-| 7.8 | 0.67 | 9.0% | 0.22x | 28.0% | 0.9% | -53.6% | 15.60 T |
+| 8.1 | 0.68 | 9.0% | 0.22x | 28.0% | 0.9% | -53.6% | 15.70 T |
 
 Laporan laba rugi per kuartal (miliar Rp):
 
@@ -89,8 +89,8 @@ Laporan laba rugi per kuartal (miliar Rp):
 
 | Kondisi | Poin |
 |---|---|
-| PER 7.8x: murah | +1.00 |
-| PBV 0.67x: di bawah nilai buku | +0.75 |
+| PER 8.1x: murah | +1.00 |
+| PBV 0.68x: di bawah nilai buku | +0.75 |
 | ROE 9%: cukup | +0.50 |
 | DER 0.22x: utang rendah | +0.75 |
 | Margin laba bersih 28%: sehat | +0.50 |
