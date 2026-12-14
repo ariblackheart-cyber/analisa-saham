@@ -9,29 +9,29 @@ Analisa teknikal otomatis untuk saham Bursa Efek Indonesia. Setiap hari bursa, G
 <!-- RINGKASAN:START -->
 | Saham | Tanggal | Close | Perubahan | Tren | Volume | Stoch | Momentum | Candle | Total | Keputusan | Fundamental |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [PWON](reports/PWON/latest.md) | 2026-12-11 | 302 | +0.00% | 5.0 | 4.0 | 4.2 | 4.5 | 5.3 | **4.6** | ⚪ TUNGGU | 7.0 Kuat |
-| [ASII](reports/ASII/latest.md) | 2026-12-11 | 5.525 | -2.64% | 5.0 | 3.2 | 4.2 | 4.5 | 3.8 | **4.2** | ⚪ TUNGGU | 8.5 Kuat |
-| [BRIS](reports/BRIS/latest.md) | 2026-12-11 | 1.140 | -0.87% | 2.0 | 4.2 | 6.5 | 3.0 | 3.0 | **3.7** | 🔴 HINDARI | 9.7 Kuat |
-| [BBRI](reports/BBRI/latest.md) | 2026-12-11 | 2.900 | -3.65% | 2.0 | 2.5 | 7.2 | 3.0 | 3.8 | **3.6** | 🔴 HINDARI | 9.0 Kuat |
+| [PWON](reports/PWON/latest.md) | 2026-12-14 | 308 | +1.99% | 10.0 | 6.1 | 6.5 | 4.5 | 5.2 | **6.7** | 🟡 PANTAU | 7.0 Kuat |
+| [ASII](reports/ASII/latest.md) | 2026-12-14 | 5.550 | +0.45% | 5.0 | 5.1 | 4.2 | 4.5 | 6.5 | **5.0** | ⚪ TUNGGU | 8.5 Kuat |
+| [BRIS](reports/BRIS/latest.md) | 2026-12-14 | 1.115 | -2.19% | 0.0 | 4.5 | 6.5 | 1.0 | 1.9 | **2.7** | 🔴 HINDARI | 9.7 Kuat |
+| [BBRI](reports/BBRI/latest.md) | 2026-12-14 | 2.890 | -0.34% | 0.0 | 2.7 | 5.0 | 1.0 | 6.1 | **2.7** | 🔴 HINDARI | 9.0 Kuat |
 <!-- RINGKASAN:END -->
 
 ## Rekomendasi teknikal
 
 <!-- REKOMENDASI:START -->
-10 nilai teknikal tertinggi dari 81 saham likuid yang dipindai (2026-12-11). Hasil aturan mekanis, bukan rekomendasi investasi.
+10 nilai teknikal tertinggi dari 81 saham likuid yang dipindai (2026-12-14). Hasil aturan mekanis, bukan rekomendasi investasi.
 
 | # | Saham | Close | Perubahan | Total | Keputusan | Tren | Volume | Stoch | Momentum | Candle |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **UNTR** | 25.625 | +0.20% | **7.6** | 🟢 BELI | 10.0 | 7.0 | 5.0 | 9.5 | 5.4 |
-| 2 | **KLBF** | 790 | +1.28% | **7.5** | 🟢 BELI | 10.0 | 7.2 | 7.2 | 6.5 | 5.6 |
-| 3 | **ACES** | 356 | +0.56% | **7.4** | 🟢 BELI | 10.0 | 6.0 | 8.0 | 6.5 | 5.3 |
-| 4 | **JSMR** | 2.770 | +0.73% | **7.4** | 🟢 BELI | 8.0 | 7.2 | 5.8 | 9.5 | 5.9 |
-| 5 | **HMSP** | 700 | -0.71% | **6.9** | 🟡 PANTAU | 10.0 | 5.8 | 5.0 | 7.5 | 5.2 |
-| 6 | **INDF** | 7.550 | -0.66% | **6.4** | 🟡 PANTAU | 10.0 | 4.8 | 5.0 | 7.5 | 2.8 |
-| 7 | **MYOR** | 1.520 | -0.65% | **6.4** | 🟡 PANTAU | 10.0 | 5.3 | 4.2 | 6.5 | 4.4 |
-| 8 | **ITMG** | 25.000 | +0.00% | **6.4** | 🟡 PANTAU | 7.0 | 4.9 | 6.5 | 7.5 | 5.5 |
-| 9 | **MAPA** | 630 | +1.61% | **6.3** | 🟡 PANTAU | 7.0 | 4.4 | 7.2 | 6.5 | 6.5 |
-| 10 | **AMRT** | 1.040 | +0.00% | **5.8** | 🟡 PANTAU | 4.0 | 5.4 | 7.2 | 6.0 | 7.4 |
+| 1 | **ACES** | 372 | +4.49% | **8.8** | 🟢 BELI | 10.0 | 8.9 | 6.5 | 9.5 | 8.5 |
+| 2 | **INTP** | 6.375 | +3.24% | **7.7** | 🟢 BELI | 10.0 | 6.1 | 7.2 | 6.5 | 8.2 |
+| 3 | **JSMR** | 2.850 | +2.89% | **7.3** | 🟢 BELI | 8.0 | 7.7 | 5.0 | 9.5 | 6.1 |
+| 4 | **MYOR** | 1.530 | +0.66% | **7.3** | 🟢 BELI | 10.0 | 6.4 | 7.2 | 6.5 | 5.4 |
+| 5 | **CMRY** | 4.420 | +2.08% | **7.1** | 🟢 BELI | 7.0 | 6.8 | 6.5 | 9.5 | 5.4 |
+| 6 | **KLBF** | 800 | +1.27% | **7.0** | 🟢 BELI | 10.0 | 7.7 | 6.5 | 6.5 | 2.5 |
+| 7 | **TLKM** | 2.150 | +2.87% | **6.8** | 🟡 PANTAU | 5.0 | 7.1 | 7.2 | 9.5 | 5.4 |
+| 8 | **DOID** | 181 | +5.85% | **6.8** | 🟡 PANTAU | 7.0 | 9.1 | 2.8 | 9.5 | 5.1 |
+| 9 | **PWON** | 308 | +1.99% | **6.7** | 🟡 PANTAU | 10.0 | 6.1 | 6.5 | 4.5 | 5.2 |
+| 10 | **HMSP** | 705 | +0.71% | **6.1** | 🟡 PANTAU | 10.0 | 8.2 | 0.5 | 7.5 | 2.5 |
 
 ### Setup day trade
 
@@ -39,21 +39,21 @@ Saham likuid yang cocok dengan aturan setup harian, diurutkan dari nilai transak
 
 | Saham | Close | Perubahan | Setup | Transaksi/hari | MA20 | RSI |
 |---|---|---|---|---|---|---|
-| **AMMN** | 3.650 | -3.18% | Bull flag | Rp 153.2 M | 3.478 | 51.3 |
-| **MDKA** | 1.975 | -0.75% | Bull flag | Rp 79.0 M | 1.924 | 47.2 |
-| **MBMA** | 390 | +0.00% | Bull flag | Rp 71.1 M | 363 | 57.1 |
-| **UNTR** | 25.625 | +0.20% | Breakout 20 hari | Rp 61.3 M | 24.384 | 61.6 |
-| **INCO** | 3.560 | -1.66% | Bull flag | Rp 48.7 M | 3.533 | 48.1 |
-| **JPFA** | 1.335 | -3.61% | Oversold (RSI < 30) | Rp 44.2 M | 1.443 | 27.5 |
-| **KLBF** | 790 | +1.28% | Kembali di atas MA20 | Rp 25.3 M | 789 | 54.8 |
-| **CTRA** | 442 | -3.49% | Oversold (RSI < 30) | Rp 24.0 M | 479 | 29.0 |
-| **JSMR** | 2.770 | +0.73% | Breakout 20 hari | Rp 22.5 M | 2.620 | 60.2 |
-| **MTEL** | 238 | -2.46% | Oversold (RSI < 30) | Rp 16.3 M | 267 | 25.5 |
-| **PWON** | 302 | +0.00% | Bull flag | Rp 11.9 M | 303 | 52.5 |
-| **TKIM** | 4.940 | -2.66% | Oversold (RSI < 30) | Rp 7.7 M | 5.548 | 25.6 |
-| **BSDE** | 396 | -1.49% | Oversold (RSI < 30) | Rp 7.1 M | 447 | 23.7 |
-| **MAPI** | 995 | +1.02% | Oversold (RSI < 30), Pantulan oversold | Rp 5.5 M | 1.051 | 28.9 |
-| **ACES** | 356 | +0.56% | Kembali di atas MA20 | Rp 5.1 M | 355 | 55.0 |
+| **TLKM** | 2.150 | +2.87% | Kembali di atas MA20 | Rp 328.2 M | 2.092 | 54.7 |
+| **AMMN** | 3.700 | +1.37% | Bull flag | Rp 149.2 M | 3.488 | 53.1 |
+| **ISAT** | 1.435 | +0.70% | Kembali di atas MA20 | Rp 76.6 M | 1.422 | 45.9 |
+| **MBMA** | 390 | +0.00% | Bull flag | Rp 69.5 M | 366 | 57.1 |
+| **JPFA** | 1.355 | +1.50% | Pantulan oversold | Rp 42.6 M | 1.435 | 31.4 |
+| **CTRA** | 444 | +0.45% | Pantulan oversold | Rp 23.8 M | 474 | 30.4 |
+| **JSMR** | 2.850 | +2.89% | Breakout 20 hari | Rp 23.1 M | 2.630 | 65.0 |
+| **MTEL** | 240 | +0.84% | Oversold (RSI < 30), Pantulan oversold | Rp 16.2 M | 264 | 27.0 |
+| **PWON** | 308 | +1.99% | Kembali di atas MA20 | Rp 12.0 M | 305 | 56.2 |
+| **CMRY** | 4.420 | +2.08% | Breakout 20 hari | Rp 11.0 M | 4.288 | 57.4 |
+| **TKIM** | 4.820 | -2.43% | Oversold (RSI < 30) | Rp 7.8 M | 5.477 | 23.8 |
+| **INTP** | 6.375 | +3.24% | Kembali di atas MA20 | Rp 7.6 M | 6.212 | 63.5 |
+| **BSDE** | 394 | -0.51% | Oversold (RSI < 30) | Rp 7.1 M | 443 | 23.2 |
+| **ACES** | 372 | +4.49% | Breakout 20 hari | Rp 5.5 M | 356 | 66.1 |
+| **MAPI** | 1.000 | +0.50% | Pantulan oversold | Rp 5.2 M | 1.044 | 30.3 |
 <!-- REKOMENDASI:END -->
 
 Setiap hari bursa, semua saham di `universe.txt` (±85 saham likuid) dinilai dengan aturan yang sama. Saham dengan rata-rata transaksi di bawah Rp 5 miliar/hari dilewati. Daftar lengkap dan alasannya ada di tab **Rekomendasi** di dashboard. Ubah daftar saham di `universe.txt` dan batas likuiditas di `screener.py`.
