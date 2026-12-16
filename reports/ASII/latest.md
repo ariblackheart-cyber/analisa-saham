@@ -1,4 +1,4 @@
-# Analisa harian ASII — 2026-12-15
+# Analisa harian ASII — 2026-12-16
 
 ![grafik](../../charts/ASII/latest.png)
 
@@ -6,68 +6,67 @@
 
 | Open | High | Low | Close | Perubahan | Volume |
 |---|---|---|---|---|---|
-| 5.550 | 5.650 | 5.475 | **5.575** | +25 (+0.45%) | 23.426.500 |
+| 5.525 | 5.575 | 5.450 | **5.525** | -50 (-0.90%) | 27.486.600 |
 
-### ⚪ Keputusan teknikal: **TUNGGU** — nilai total **4.9/10**
+### ⚪ Keputusan teknikal: **TUNGGU** — nilai total **4.7/10**
 
 Sinyal campur aduk. Belum ada alasan teknikal yang jelas untuk masuk.
 
 | Aspek | Nilai | |
 |---|---|---|
 | Tren | **5.0**/10 | `█████░░░░░` |
-| Volume | **5.5**/10 | `█████░░░░░` |
+| Volume | **4.9**/10 | `█████░░░░░` |
 | Stochastic | **4.2**/10 | `████░░░░░░` |
 | Momentum | **4.5**/10 | `████░░░░░░` |
-| Candle | **5.2**/10 | `█████░░░░░` |
+| Candle | **5.0**/10 | `█████░░░░░` |
 
 **Level harga (otomatis):**
 
 - Support 20 hari: 5.200 · Resistance 20 hari: 5.900
 - Batas rugi (stop loss): 5.200 (di bawah support atau −5%)
-- Target 1: 5.596 · Target 2: 5.900
-- Rasio untung : rugi ke target 1 = 0.06 : 1 (kurang menarik, idealnya ≥ 1,5)
+- Target 1: 5.598 · Target 2: 5.900
+- Rasio untung : rugi ke target 1 = 0.22 : 1 (kurang menarik, idealnya ≥ 1,5)
 
 ## 1. Candlestick
 
-Candle hijau (ditutup naik). Badan 14% dari rentang hari ini, sumbu atas 43%, sumbu bawah 43%.
+Candle netral. Badan 0% dari rentang hari ini, sumbu atas 40%, sumbu bawah 60%.
 
-- ⚪ **Spinning top** — Sumbu atas dan bawah panjang, badan kecil: pasar ragu.
+- ⚪ **Doji** — Badan sangat kecil: pasar ragu, kekuatan beli dan jual seimbang.
 
 ## 2. Volume
 
-- Volume hari ini 23.426.500 lembar, rata-rata 20 hari 40.846.910 (**0.57x** rata-rata).
+- Volume hari ini 27.486.600 lembar, rata-rata 20 hari 39.416.250 (**0.70x** rata-rata).
 - Volume sepi: pergerakan hari ini kurang meyakinkan.
-- 5 hari terakhir: volume candle hijau 47%, candle merah 53%.
+- 5 hari terakhir: volume candle hijau 64%, candle merah 36%.
 
 ## 3. Stochastic & Stoch RSI
 
-- Stochastic (14,3,3): %K 29.4, %D 41.9, zona **tengah**.
-- Stoch RSI (14,14,3,3): K 4.6, D 6.4, zona **oversold**.
+- Stochastic (14,3,3): %K 23.4, %D 32.3, zona **tengah**.
+- Stoch RSI (14,14,3,3): K 4.6, D 5.8, zona **oversold**.
 - K di bawah D: momentum masih turun.
 
 ## 4. Tren (Moving Average)
 
-Tren jangka pendek: **sideways / belum jelas** (MA20 berubah 18 dalam 5 hari).
-- Harga di bawah MA5 (5.580).
-- Harga di bawah MA20 (5.596).
-- Harga di atas MA100 (5.008).
-- **Death cross pendek:** MA5 baru memotong MA20 ke bawah.
+Tren jangka pendek: **sideways / belum jelas** (MA20 berubah 2 dalam 5 hari).
+- Harga di bawah MA5 (5.570).
+- Harga di bawah MA20 (5.598).
+- Harga di atas MA100 (5.014).
 
 ## 5. Bollinger Bands
 
-- Bollinger (20,2): atas 5.886, tengah 5.596, bawah 5.306. Posisi harga 46% dari pita bawah ke atas, lebar pita 10.4%.
+- Bollinger (20,2): atas 5.886, tengah 5.598, bawah 5.309. Posisi harga 37% dari pita bawah ke atas, lebar pita 10.3%.
 
 ## 6. MACD & RSI
 
-- MACD (12,26,9): garis 109.19, sinyal 153.49, histogram -44.30.
+- MACD (12,26,9): garis 95.15, sinyal 141.82, histogram -46.67.
 - Histogram memburuk dibanding kemarin.
-- RSI (14): 53.8.
+- RSI (14): 51.7.
 
 ## 7. Support & Resistance
 
 - Support 20 hari (low terendah): 5.200.
 - Resistance 20 hari (high tertinggi): 5.900.
-- Resistance terdekat lain: MA20 5.596, MA100 5.008.
+- Resistance terdekat lain: MA20 5.598, MA100 5.014.
 
 ## 8. Fundamental (laporan keuangan)
 
@@ -75,7 +74,7 @@ Tren jangka pendek: **sideways / belum jelas** (MA20 berubah 18 dalam 5 hari).
 
 | PER | PBV | ROE | DER | Margin laba | Pendapatan YoY | Laba YoY | Kapitalisasi |
 |---|---|---|---|---|---|---|---|
-| 7.5 | 0.93 | 11.6% | 0.39x | 9.2% | 8.1% | 5.7% | 221.26 T |
+| 7.4 | 0.92 | 11.6% | 0.39x | 9.2% | 8.1% | 5.7% | 219.27 T |
 
 Laporan laba rugi per kuartal (miliar Rp):
 
@@ -89,8 +88,8 @@ Laporan laba rugi per kuartal (miliar Rp):
 
 | Kondisi | Poin |
 |---|---|
-| PER 7.5x: murah | +1.00 |
-| PBV 0.93x: di bawah nilai buku | +0.75 |
+| PER 7.4x: murah | +1.00 |
+| PBV 0.92x: di bawah nilai buku | +0.75 |
 | ROE 12%: cukup | +0.50 |
 | DER 0.39x: utang rendah | +0.75 |
 | Pendapatan tumbuh +8% YoY | +0.33 |
@@ -111,12 +110,12 @@ Setiap aspek mulai dari **5** (netral), lalu ditambah atau dikurangi poin di baw
 | Harga di atas MA100 | +1.50 |
 | MA20 menanjak dalam 5 hari | +1.00 |
 
-**Volume: 5.5/10** (bobot 20%)
+**Volume: 4.9/10** (bobot 20%)
 
 | Kondisi | Poin |
 |---|---|
-| Harga naik dengan volume 0.57x rata-rata 20 hari | +0.57 |
-| Volume hijau 5 hari 47% (akumulasi vs distribusi) | -0.12 |
+| Harga turun dengan volume 0.70x rata-rata 20 hari | -0.70 |
+| Volume hijau 5 hari 64% (akumulasi vs distribusi) | +0.55 |
 
 **Stochastic: 4.2/10** (bobot 20%)
 
@@ -133,13 +132,13 @@ Setiap aspek mulai dari **5** (netral), lalu ditambah atau dikurangi poin di baw
 | MACD di bawah garis sinyal | -1.50 |
 | MACD di atas nol | +1.00 |
 | Histogram MACD memburuk | -1.00 |
-| RSI 54 di zona kuat (50–70) | +1.00 |
+| RSI 52 di zona kuat (50–70) | +1.00 |
 
-**Candle: 5.2/10** (bobot 15%)
+**Candle: 5.0/10** (bobot 15%)
 
 | Kondisi | Poin |
 |---|---|
-| Badan candle hijau 14% dari rentang | +0.21 |
+| Badan candle netral 0% dari rentang | +0.00 |
 
 
 _Laporan ini dibuat otomatis dari aturan teknikal sederhana. Bukan rekomendasi beli atau jual; selalu kombinasikan dengan analisa sendiri dan manajemen risiko._
