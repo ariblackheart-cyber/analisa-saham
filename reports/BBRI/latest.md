@@ -1,4 +1,4 @@
-# Analisa harian BBRI — 2026-12-18
+# Analisa harian BBRI — 2026-12-21
 
 ![grafik](../../charts/BBRI/latest.png)
 
@@ -6,68 +6,68 @@
 
 | Open | High | Low | Close | Perubahan | Volume |
 |---|---|---|---|---|---|
-| 2.880 | 3.040 | 2.870 | **3.040** | +180 (+6.29%) | 329.832.400 |
+| 3.030 | 3.030 | 2.980 | **3.000** | -40 (-1.32%) | 251.984.900 |
 
-### 🟡 Keputusan teknikal: **PANTAU** — nilai total **6.3/10**
+### 🔴 Keputusan teknikal: **HINDARI** — nilai total **3.9/10**
 
-Cukup positif, tetapi belum kuat. Tunggu konfirmasi candle/volume berikutnya.
+Mayoritas indikator searah turun. Bagi yang memegang, pertimbangkan batas rugi.
 
 | Aspek | Nilai | |
 |---|---|---|
-| Tren | **5.0**/10 | `█████░░░░░` |
-| Volume | **7.3**/10 | `███████░░░` |
-| Stochastic | **7.2**/10 | `███████░░░` |
+| Tren | **2.0**/10 | `██░░░░░░░░` |
+| Volume | **4.2**/10 | `████░░░░░░` |
+| Stochastic | **6.5**/10 | `██████░░░░` |
 | Momentum | **4.5**/10 | `████░░░░░░` |
-| Candle | **8.4**/10 | `████████░░` |
+| Candle | **2.6**/10 | `███░░░░░░░` |
 
 **Level harga (otomatis):**
 
 - Support 20 hari: 2.790 · Resistance 20 hari: 3.150
 - Batas rugi (stop loss): 2.790 (di bawah support atau −5%)
-- Target 1: 3.150 · Target 2: 3.193
-- Rasio untung : rugi ke target 1 = 0.44 : 1 (kurang menarik, idealnya ≥ 1,5)
+- Target 1: 3.020 · Target 2: 3.150
+- Rasio untung : rugi ke target 1 = 0.09 : 1 (kurang menarik, idealnya ≥ 1,5)
 
 ## 1. Candlestick
 
-Candle hijau (ditutup naik). Badan 94% dari rentang hari ini, sumbu atas 0%, sumbu bawah 6%.
+Candle merah (ditutup turun). Badan 60% dari rentang hari ini, sumbu atas 0%, sumbu bawah 40%.
 
-- 🟢 **Marubozu hijau** — Hampir tanpa sumbu: pembeli menguasai sepanjang hari.
+- 🔴 **Harami** — Badan kecil berada di dalam badan besar sebelumnya: momentum sebelumnya melemah.
 
 ## 2. Volume
 
-- Volume hari ini 329.832.400 lembar, rata-rata 20 hari 201.529.545 (**1.64x** rata-rata).
-- Volume tinggi saat harga naik: kenaikan didukung minat beli yang kuat.
-- 5 hari terakhir: volume candle hijau 67%, candle merah 33%.
+- Volume hari ini 251.984.900 lembar, rata-rata 20 hari 198.760.340 (**1.27x** rata-rata).
+- Volume normal.
+- 5 hari terakhir: volume candle hijau 61%, candle merah 39%.
 
 ## 3. Stochastic & Stoch RSI
 
-- Stochastic (14,3,3): %K 38.0, %D 27.2, zona **tengah**.
-- Stoch RSI (14,14,3,3): K 25.7, D 9.8, zona **tengah**.
-- Stoch RSI K memotong D ke atas: momentum mulai menguat.
+- Stochastic (14,3,3): %K 49.1, %D 37.3, zona **tengah**.
+- Stoch RSI (14,14,3,3): K 48.5, D 25.3, zona **tengah**.
+- K di atas D: momentum masih naik.
 
 ## 4. Tren (Moving Average)
 
-Tren jangka pendek: **sideways / belum jelas** (MA20 berubah -42 dalam 5 hari).
-- Harga di atas MA5 (2.914).
-- Harga di atas MA20 (3.023).
+Tren jangka pendek: **turun** (MA20 berubah -35 dalam 5 hari).
+- Harga di atas MA5 (2.936).
+- Harga di bawah MA20 (3.020).
 - Harga di bawah MA100 (3.069).
 
 ## 5. Bollinger Bands
 
-- Bollinger (20,2): atas 3.193, tengah 3.023, bawah 2.853. Posisi harga 55% dari pita bawah ke atas, lebar pita 11.2%.
+- Bollinger (20,2): atas 3.188, tengah 3.020, bawah 2.851. Posisi harga 44% dari pita bawah ke atas, lebar pita 11.2%.
 
 ## 6. MACD & RSI
 
-- MACD (12,26,9): garis -19.09, sinyal -3.89, histogram -15.21.
+- MACD (12,26,9): garis -15.10, sinyal -6.13, histogram -8.97.
 - Histogram membaik dibanding kemarin: tekanan turun berkurang / tekanan naik bertambah.
 - MACD masih di bawah nol: tren menengah masih lemah.
-- RSI (14): 54.5.
+- RSI (14): 51.0.
 
 ## 7. Support & Resistance
 
 - Support 20 hari (low terendah): 2.790.
 - Resistance 20 hari (high tertinggi): 3.150.
-- Resistance terdekat lain: MA20 3.023, MA100 3.069.
+- Resistance terdekat lain: MA20 3.020, MA100 3.069.
 
 ## 8. Fundamental (laporan keuangan)
 
@@ -75,7 +75,7 @@ Tren jangka pendek: **sideways / belum jelas** (MA20 berubah -42 dalam 5 hari).
 
 | PER | PBV | ROE | DER | Margin laba | Pendapatan YoY | Laba YoY | Kapitalisasi |
 |---|---|---|---|---|---|---|---|
-| 7.2 | 1.35 | 18.7% | 0.60x | 42.8% | 5.4% | 33.5% | 458.05 T |
+| 7.1 | 1.33 | 18.7% | 0.60x | 42.8% | 5.4% | 33.5% | 452.02 T |
 
 Laporan laba rugi per kuartal (miliar Rp):
 
@@ -89,7 +89,7 @@ Laporan laba rugi per kuartal (miliar Rp):
 
 | Kondisi | Poin |
 |---|---|
-| PER 7.2x: murah | +1.00 |
+| PER 7.1x: murah | +1.00 |
 | ROE 19%: sangat efisien | +1.25 |
 | Margin laba bersih 43%: sehat | +0.50 |
 | Pendapatan tumbuh +5% YoY | +0.21 |
@@ -101,28 +101,28 @@ _Sumber: Yahoo Finance. Untuk keputusan penting, cocokkan dengan laporan resmi d
 
 Setiap aspek mulai dari **5** (netral), lalu ditambah atau dikurangi poin di bawah ini, dan dibatasi 0–10. Nilai total = rata-rata berbobot.
 
-**Tren: 5.0/10** (bobot 25%)
+**Tren: 2.0/10** (bobot 25%)
 
 | Kondisi | Poin |
 |---|---|
 | Harga di atas MA5 | +1.00 |
-| Harga di atas MA20 | +1.50 |
+| Harga di bawah MA20 | -1.50 |
 | Harga di bawah MA100 | -1.50 |
 | MA20 menurun dalam 5 hari | -1.00 |
 
-**Volume: 7.3/10** (bobot 20%)
+**Volume: 4.2/10** (bobot 20%)
 
 | Kondisi | Poin |
 |---|---|
-| Harga naik dengan volume 1.64x rata-rata 20 hari | +1.64 |
-| Volume hijau 5 hari 67% (akumulasi vs distribusi) | +0.66 |
+| Harga turun dengan volume 1.27x rata-rata 20 hari | -1.27 |
+| Volume hijau 5 hari 61% (akumulasi vs distribusi) | +0.46 |
 
-**Stochastic: 7.2/10** (bobot 20%)
+**Stochastic: 6.5/10** (bobot 20%)
 
 | Kondisi | Poin |
 |---|---|
 | Stochastic: K di atas D | +0.75 |
-| Stoch RSI: K memotong D ke atas | +1.50 |
+| Stoch RSI: K di atas D | +0.75 |
 
 **Momentum: 4.5/10** (bobot 20%)
 
@@ -131,14 +131,15 @@ Setiap aspek mulai dari **5** (netral), lalu ditambah atau dikurangi poin di baw
 | MACD di bawah garis sinyal | -1.50 |
 | MACD di bawah nol | -1.00 |
 | Histogram MACD membaik | +1.00 |
-| RSI 55 di zona kuat (50–70) | +1.00 |
+| RSI 51 di zona kuat (50–70) | +1.00 |
 
-**Candle: 8.4/10** (bobot 15%)
+**Candle: 2.6/10** (bobot 15%)
 
 | Kondisi | Poin |
 |---|---|
-| Badan candle hijau 94% dari rentang | +1.41 |
-| Pola Marubozu hijau | +2.00 |
+| Badan candle merah 60% dari rentang | -0.90 |
+| Sumbu bawah lebih panjang: ada penolakan harga rendah | +0.50 |
+| Pola Harami | -2.00 |
 
 
 _Laporan ini dibuat otomatis dari aturan teknikal sederhana. Bukan rekomendasi beli atau jual; selalu kombinasikan dengan analisa sendiri dan manajemen risiko._
