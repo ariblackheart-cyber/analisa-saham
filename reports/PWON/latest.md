@@ -1,4 +1,4 @@
-# Analisa harian PWON — 2026-12-21
+# Analisa harian PWON — 2026-12-22
 
 ![grafik](../../charts/PWON/latest.png)
 
@@ -6,65 +6,66 @@
 
 | Open | High | Low | Close | Perubahan | Volume |
 |---|---|---|---|---|---|
-| 320 | 320 | 310 | **312** | -8 (-2.50%) | 23.935.100 |
+| 314 | 318 | 308 | **314** | +2 (+0.64%) | 24.569.700 |
 
-### 🟡 Keputusan teknikal: **PANTAU** — nilai total **6.6/10**
+### 🟢 Keputusan teknikal: **BELI** — nilai total **7.4/10**
 
-Cukup positif, tetapi belum kuat. Tunggu konfirmasi candle/volume berikutnya.
+Mayoritas indikator searah naik dan tren mendukung.
 
 | Aspek | Nilai | |
 |---|---|---|
 | Tren | **10.0**/10 | `██████████` |
-| Volume | **4.4**/10 | `████░░░░░░` |
+| Volume | **6.3**/10 | `██████░░░░` |
 | Stochastic | **6.5**/10 | `██████░░░░` |
 | Momentum | **6.5**/10 | `██████░░░░` |
-| Candle | **3.8**/10 | `████░░░░░░` |
+| Candle | **7.0**/10 | `███████░░░` |
 
 **Level harga (otomatis):**
 
-- Support 20 hari: 294 · Resistance 20 hari: 338
-- Batas rugi (stop loss): 294 (di bawah support atau −5%)
+- Support 20 hari: 296 · Resistance 20 hari: 338
+- Batas rugi (stop loss): 296 (di bawah support atau −5%)
 - Target 1: 338 · Target 2: 332
-- Rasio untung : rugi ke target 1 = 1.44 : 1 (kurang menarik, idealnya ≥ 1,5)
+- Rasio untung : rugi ke target 1 = 1.33 : 1 (kurang menarik, idealnya ≥ 1,5)
 
 ## 1. Candlestick
 
-Candle merah (ditutup turun). Badan 80% dari rentang hari ini, sumbu atas 0%, sumbu bawah 20%.
+Candle netral. Badan 0% dari rentang hari ini, sumbu atas 40%, sumbu bawah 60%.
 
-- Tidak ada pola candle khusus yang terdeteksi.
+- ⚪ **Doji** — Badan sangat kecil: pasar ragu, kekuatan beli dan jual seimbang.
+- 🟢 **Harami** — Badan kecil berada di dalam badan besar sebelumnya: momentum sebelumnya melemah.
 
 ## 2. Volume
 
-- Volume hari ini 23.935.100 lembar, rata-rata 20 hari 37.218.840 (**0.64x** rata-rata).
-- Volume sepi: pergerakan hari ini kurang meyakinkan.
-- 5 hari terakhir: volume candle hijau 52%, candle merah 48%.
+- Volume hari ini 24.569.700 lembar, rata-rata 20 hari 33.011.215 (**0.74x** rata-rata).
+- Volume normal.
+- 5 hari terakhir: volume candle hijau 64%, candle merah 36%.
 
 ## 3. Stochastic & Stoch RSI
 
-- Stochastic (14,3,3): %K 49.0, %D 37.0, zona **tengah**.
-- Stoch RSI (14,14,3,3): K 35.1, D 23.5, zona **tengah**.
+- Stochastic (14,3,3): %K 57.9, %D 48.3, zona **tengah**.
+- Stoch RSI (14,14,3,3): K 40.6, D 34.1, zona **tengah**.
 - K di atas D: momentum masih naik.
 
 ## 4. Tren (Moving Average)
 
-Tren jangka pendek: **naik** (MA20 berubah 7 dalam 5 hari).
-- Harga di atas MA5 (310).
+Tren jangka pendek: **naik** (MA20 berubah 6 dalam 5 hari).
+- Harga di atas MA5 (312).
 - Harga di atas MA20 (312).
 - Harga di atas MA100 (278).
 
 ## 5. Bollinger Bands
 
-- Bollinger (20,2): atas 332, tengah 312, bawah 292. Posisi harga 50% dari pita bawah ke atas, lebar pita 12.6%.
+- Bollinger (20,2): atas 332, tengah 312, bawah 293. Posisi harga 54% dari pita bawah ke atas, lebar pita 12.2%.
 
 ## 6. MACD & RSI
 
-- MACD (12,26,9): garis 6.30, sinyal 7.49, histogram -1.19.
+- MACD (12,26,9): garis 6.20, sinyal 7.23, histogram -1.03.
 - Histogram membaik dibanding kemarin: tekanan turun berkurang / tekanan naik bertambah.
-- RSI (14): 56.1.
+- RSI (14): 57.2.
 
 ## 7. Support & Resistance
 
-- Support 20 hari (low terendah): 294.
+- Support 20 hari (low terendah): 296.
 - Resistance 20 hari (high tertinggi): 338.
 - Resistance terdekat lain: MA20 312, MA100 278.
 
@@ -74,7 +75,7 @@ Tren jangka pendek: **naik** (MA20 berubah 7 dalam 5 hari).
 
 | PER | PBV | ROE | DER | Margin laba | Pendapatan YoY | Laba YoY | Kapitalisasi |
 |---|---|---|---|---|---|---|---|
-| 7.5 | 0.65 | 9.0% | 0.22x | 28.0% | 5.1% | -53.6% | 15.03 T |
+| 7.5 | 0.65 | 9.0% | 0.22x | 28.0% | 5.1% | -53.6% | 15.12 T |
 
 Laporan laba rugi per kuartal (miliar Rp):
 
@@ -111,12 +112,12 @@ Setiap aspek mulai dari **5** (netral), lalu ditambah atau dikurangi poin di baw
 | Harga di atas MA100 | +1.50 |
 | MA20 menanjak dalam 5 hari | +1.00 |
 
-**Volume: 4.4/10** (bobot 20%)
+**Volume: 6.3/10** (bobot 20%)
 
 | Kondisi | Poin |
 |---|---|
-| Harga turun dengan volume 0.64x rata-rata 20 hari | -0.64 |
-| Volume hijau 5 hari 52% (akumulasi vs distribusi) | +0.09 |
+| Harga naik dengan volume 0.74x rata-rata 20 hari | +0.74 |
+| Volume hijau 5 hari 64% (akumulasi vs distribusi) | +0.57 |
 
 **Stochastic: 6.5/10** (bobot 20%)
 
@@ -132,13 +133,14 @@ Setiap aspek mulai dari **5** (netral), lalu ditambah atau dikurangi poin di baw
 | MACD di bawah garis sinyal | -1.50 |
 | MACD di atas nol | +1.00 |
 | Histogram MACD membaik | +1.00 |
-| RSI 56 di zona kuat (50–70) | +1.00 |
+| RSI 57 di zona kuat (50–70) | +1.00 |
 
-**Candle: 3.8/10** (bobot 15%)
+**Candle: 7.0/10** (bobot 15%)
 
 | Kondisi | Poin |
 |---|---|
-| Badan candle merah 80% dari rentang | -1.20 |
+| Badan candle netral 0% dari rentang | +0.00 |
+| Pola Harami | +2.00 |
 
 
 _Laporan ini dibuat otomatis dari aturan teknikal sederhana. Bukan rekomendasi beli atau jual; selalu kombinasikan dengan analisa sendiri dan manajemen risiko._

@@ -1,4 +1,4 @@
-# Analisa harian ASII — 2026-12-21
+# Analisa harian ASII — 2026-12-22
 
 ![grafik](../../charts/ASII/latest.png)
 
@@ -6,67 +6,67 @@
 
 | Open | High | Low | Close | Perubahan | Volume |
 |---|---|---|---|---|---|
-| 5.600 | 5.675 | 5.575 | **5.650** | +50 (+0.89%) | 24.544.500 |
+| 5.650 | 5.650 | 5.575 | **5.600** | -50 (-0.88%) | 29.583.000 |
 
-### 🟢 Keputusan teknikal: **BELI** — nilai total **7.5/10**
+### 🟡 Keputusan teknikal: **PANTAU** — nilai total **5.7/10**
 
-Mayoritas indikator searah naik dan tren mendukung.
+Cukup positif, tetapi belum kuat. Tunggu konfirmasi candle/volume berikutnya.
 
 | Aspek | Nilai | |
 |---|---|---|
-| Tren | **10.0**/10 | `██████████` |
-| Volume | **7.7**/10 | `████████░░` |
+| Tren | **7.0**/10 | `███████░░░` |
+| Volume | **4.8**/10 | `█████░░░░░` |
 | Stochastic | **6.5**/10 | `██████░░░░` |
 | Momentum | **6.5**/10 | `██████░░░░` |
-| Candle | **5.8**/10 | `██████░░░░` |
+| Candle | **2.5**/10 | `██░░░░░░░░` |
 
 **Level harga (otomatis):**
 
-- Support 20 hari: 5.325 · Resistance 20 hari: 5.900
-- Batas rugi (stop loss): 5.325 (di bawah support atau −5%)
-- Target 1: 5.900 · Target 2: 5.842
-- Rasio untung : rugi ke target 1 = 0.77 : 1 (kurang menarik, idealnya ≥ 1,5)
+- Support 20 hari: 5.400 · Resistance 20 hari: 5.900
+- Batas rugi (stop loss): 5.320 (di bawah support atau −5%)
+- Target 1: 5.642 · Target 2: 5.900
+- Rasio untung : rugi ke target 1 = 0.15 : 1 (kurang menarik, idealnya ≥ 1,5)
 
 ## 1. Candlestick
 
-Candle hijau (ditutup naik). Badan 50% dari rentang hari ini, sumbu atas 25%, sumbu bawah 25%.
+Candle merah (ditutup turun). Badan 67% dari rentang hari ini, sumbu atas 0%, sumbu bawah 33%.
 
-- Tidak ada pola candle khusus yang terdeteksi.
+- 🔴 **Bearish engulfing** — Badan merah menelan badan hijau sebelumnya: penjual mengambil alih.
 
 ## 2. Volume
 
-- Volume hari ini 24.544.500 lembar, rata-rata 20 hari 36.058.705 (**0.68x** rata-rata).
-- Volume sepi: pergerakan hari ini kurang meyakinkan.
-- 5 hari terakhir: volume candle hijau 100%, candle merah 0%.
+- Volume hari ini 29.583.000 lembar, rata-rata 20 hari 34.669.885 (**0.85x** rata-rata).
+- Volume normal.
+- 5 hari terakhir: volume candle hijau 65%, candle merah 35%.
 
 ## 3. Stochastic & Stoch RSI
 
-- Stochastic (14,3,3): %K 36.1, %D 28.2, zona **tengah**.
-- Stoch RSI (14,14,3,3): K 21.0, D 12.0, zona **tengah**.
+- Stochastic (14,3,3): %K 43.5, %D 35.1, zona **tengah**.
+- Stoch RSI (14,14,3,3): K 27.1, D 18.9, zona **tengah**.
 - K di atas D: momentum masih naik.
 
 ## 4. Tren (Moving Average)
 
-Tren jangka pendek: **naik** (MA20 berubah 35 dalam 5 hari).
-- Harga di atas MA5 (5.585).
-- Harga di atas MA20 (5.635).
-- Harga di atas MA100 (5.033).
+Tren jangka pendek: **sideways / belum jelas** (MA20 berubah 46 dalam 5 hari).
+- Harga di atas MA5 (5.590).
+- Harga di bawah MA20 (5.642).
+- Harga di atas MA100 (5.038).
 
 ## 5. Bollinger Bands
 
-- Bollinger (20,2): atas 5.842, tengah 5.635, bawah 5.428. Posisi harga 54% dari pita bawah ke atas, lebar pita 7.3%.
+- Bollinger (20,2): atas 5.832, tengah 5.642, bawah 5.453. Posisi harga 39% dari pita bawah ke atas, lebar pita 6.7%.
 
 ## 6. MACD & RSI
 
-- MACD (12,26,9): garis 80.60, sinyal 112.95, histogram -32.36.
+- MACD (12,26,9): garis 74.81, sinyal 105.32, histogram -30.52.
 - Histogram membaik dibanding kemarin: tekanan turun berkurang / tekanan naik bertambah.
-- RSI (14): 56.6.
+- RSI (14): 54.1.
 
 ## 7. Support & Resistance
 
-- Support 20 hari (low terendah): 5.325.
+- Support 20 hari (low terendah): 5.400.
 - Resistance 20 hari (high tertinggi): 5.900.
-- Resistance terdekat lain: MA20 5.635, MA100 5.033.
+- Resistance terdekat lain: MA20 5.642, MA100 5.038.
 
 ## 8. Fundamental (laporan keuangan)
 
@@ -74,7 +74,7 @@ Tren jangka pendek: **naik** (MA20 berubah 35 dalam 5 hari).
 
 | PER | PBV | ROE | DER | Margin laba | Pendapatan YoY | Laba YoY | Kapitalisasi |
 |---|---|---|---|---|---|---|---|
-| 7.6 | 0.94 | 11.6% | 0.39x | 9.2% | 6.4% | 5.7% | 224.23 T |
+| 7.5 | 0.93 | 11.6% | 0.39x | 9.2% | 6.4% | 5.7% | 222.25 T |
 
 Laporan laba rugi per kuartal (miliar Rp):
 
@@ -88,8 +88,8 @@ Laporan laba rugi per kuartal (miliar Rp):
 
 | Kondisi | Poin |
 |---|---|
-| PER 7.6x: murah | +1.00 |
-| PBV 0.94x: di bawah nilai buku | +0.75 |
+| PER 7.5x: murah | +1.00 |
+| PBV 0.93x: di bawah nilai buku | +0.75 |
 | ROE 12%: cukup | +0.50 |
 | DER 0.39x: utang rendah | +0.75 |
 | Pendapatan tumbuh +6% YoY | +0.26 |
@@ -101,21 +101,21 @@ _Sumber: Yahoo Finance. Untuk keputusan penting, cocokkan dengan laporan resmi d
 
 Setiap aspek mulai dari **5** (netral), lalu ditambah atau dikurangi poin di bawah ini, dan dibatasi 0–10. Nilai total = rata-rata berbobot.
 
-**Tren: 10.0/10** (bobot 25%)
+**Tren: 7.0/10** (bobot 25%)
 
 | Kondisi | Poin |
 |---|---|
 | Harga di atas MA5 | +1.00 |
-| Harga di atas MA20 | +1.50 |
+| Harga di bawah MA20 | -1.50 |
 | Harga di atas MA100 | +1.50 |
 | MA20 menanjak dalam 5 hari | +1.00 |
 
-**Volume: 7.7/10** (bobot 20%)
+**Volume: 4.8/10** (bobot 20%)
 
 | Kondisi | Poin |
 |---|---|
-| Harga naik dengan volume 0.68x rata-rata 20 hari | +0.68 |
-| Volume hijau 5 hari 100% (akumulasi vs distribusi) | +2.00 |
+| Harga turun dengan volume 0.85x rata-rata 20 hari | -0.85 |
+| Volume hijau 5 hari 65% (akumulasi vs distribusi) | +0.61 |
 
 **Stochastic: 6.5/10** (bobot 20%)
 
@@ -131,13 +131,15 @@ Setiap aspek mulai dari **5** (netral), lalu ditambah atau dikurangi poin di baw
 | MACD di bawah garis sinyal | -1.50 |
 | MACD di atas nol | +1.00 |
 | Histogram MACD membaik | +1.00 |
-| RSI 57 di zona kuat (50–70) | +1.00 |
+| RSI 54 di zona kuat (50–70) | +1.00 |
 
-**Candle: 5.8/10** (bobot 15%)
+**Candle: 2.5/10** (bobot 15%)
 
 | Kondisi | Poin |
 |---|---|
-| Badan candle hijau 50% dari rentang | +0.75 |
+| Badan candle merah 67% dari rentang | -1.00 |
+| Sumbu bawah lebih panjang: ada penolakan harga rendah | +0.50 |
+| Pola Bearish engulfing | -2.00 |
 
 
 _Laporan ini dibuat otomatis dari aturan teknikal sederhana. Bukan rekomendasi beli atau jual; selalu kombinasikan dengan analisa sendiri dan manajemen risiko._
