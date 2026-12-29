@@ -6,7 +6,7 @@
 
 | Open | High | Low | Close | Perubahan | Volume |
 |---|---|---|---|---|---|
-| 3.000 | 3.010 | 2.980 | **2.980** | -10 (-0.33%) | 189.904.100 |
+| 3.000 | 3.010 | 2.980 | **2.980** | -10 (-0.33%) | 186.773.000 |
 
 ### 🔴 Keputusan teknikal: **HINDARI** — nilai total **2.7/10**
 
@@ -35,7 +35,7 @@ Candle merah (ditutup turun). Badan 67% dari rentang hari ini, sumbu atas 33%, s
 
 ## 2. Volume
 
-- Volume hari ini 189.904.100 lembar, rata-rata 20 hari 195.198.330 (**0.97x** rata-rata).
+- Volume hari ini 186.773.000 lembar, rata-rata 20 hari 195.041.775 (**0.96x** rata-rata).
 - Volume normal.
 - 5 hari terakhir: volume candle hijau 36%, candle merah 64%.
 
@@ -75,7 +75,7 @@ Tren jangka pendek: **turun** (MA20 berubah -21 dalam 5 hari).
 
 | PER | PBV | ROE | DER | Margin laba | Pendapatan YoY | Laba YoY | Kapitalisasi |
 |---|---|---|---|---|---|---|---|
-| 7.1 | 1.33 | 18.7% | 0.60x | 42.8% | 5.4% | 33.5% | 449.01 T |
+| 7.2 | 1.35 | 18.7% | 0.60x | 42.8% | 5.4% | 33.5% | 458.05 T |
 
 Laporan laba rugi per kuartal (miliar Rp):
 
@@ -89,7 +89,7 @@ Laporan laba rugi per kuartal (miliar Rp):
 
 | Kondisi | Poin |
 |---|---|
-| PER 7.1x: murah | +1.00 |
+| PER 7.2x: murah | +1.00 |
 | ROE 19%: sangat efisien | +1.25 |
 | Margin laba bersih 43%: sehat | +0.50 |
 | Pendapatan tumbuh +5% YoY | +0.21 |
@@ -114,8 +114,8 @@ Setiap aspek mulai dari **5** (netral), lalu ditambah atau dikurangi poin di baw
 
 | Kondisi | Poin |
 |---|---|
-| Harga turun dengan volume 0.97x rata-rata 20 hari | -0.97 |
-| Volume hijau 5 hari 36% (akumulasi vs distribusi) | -0.57 |
+| Harga turun dengan volume 0.96x rata-rata 20 hari | -0.96 |
+| Volume hijau 5 hari 36% (akumulasi vs distribusi) | -0.56 |
 
 **Stochastic: 4.2/10** (bobot 20%)
 

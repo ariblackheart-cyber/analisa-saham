@@ -1,121 +1,120 @@
-# Analisa harian EMAS — 2026-12-24
+# Analisa harian EMAS — 2026-12-28
 
 ![grafik](../../charts/EMAS/latest.png)
 
 ## Ringkasan
 
-Harga emas dunia **USD 3,646.70/oz** × kurs **Rp 18.449** ÷ 31.10 gram = **Rp 2.163.037/gram** (spot, belum termasuk premi Antam/toko emas).
+Harga emas dunia **USD 3,603.10/oz** × kurs **Rp 18.412** ÷ 31.10 gram = **Rp 2.132.878/gram** (spot, belum termasuk premi Antam/toko emas).
 
 | Open | High | Low | Close | Perubahan | Volume |
 |---|---|---|---|---|---|
-| 2.160.012 | 2.181.365 | 2.148.030 | **2.163.037** | +22252 (+1.04%) | 89.293 |
+| 2.166.383 | 2.166.501 | 2.127.550 | **2.132.878** | -30159 (-1.39%) | 65.155 |
 
-### ⚪ Keputusan teknikal: **TUNGGU** — nilai total **5.3/10**
+### 🔴 Keputusan teknikal: **HINDARI** — nilai total **3.2/10**
 
-Sinyal campur aduk. Belum ada alasan teknikal yang jelas untuk masuk.
+Mayoritas indikator searah turun. Bagi yang memegang, pertimbangkan batas rugi.
 
 | Aspek | Nilai | |
 |---|---|---|
-| Tren | **4.0**/10 | `████░░░░░░` |
-| Volume | **5.1**/10 | `█████░░░░░` |
-| Stochastic | **5.0**/10 | `█████░░░░░` |
-| Momentum | **6.0**/10 | `██████░░░░` |
-| Candle | **7.1**/10 | `███████░░░` |
+| Tren | **2.0**/10 | `██░░░░░░░░` |
+| Volume | **4.0**/10 | `████░░░░░░` |
+| Stochastic | **7.2**/10 | `███████░░░` |
+| Momentum | **1.0**/10 | `█░░░░░░░░░` |
+| Candle | **1.7**/10 | `██░░░░░░░░` |
 
 **Level harga (otomatis):**
 
-- Support 20 hari: 2.021.048 · Resistance 20 hari: 2.293.396
-- Batas rugi (stop loss): 2.021.048 (di bawah support atau −5%)
-- Target 1: 2.178.581 · Target 2: 2.293.396
-- Rasio untung : rugi ke target 1 = 0.11 : 1 (kurang menarik, idealnya ≥ 1,5)
+- Support 20 hari: 2.063.300 · Resistance 20 hari: 2.293.396
+- Batas rugi (stop loss): 2.026.234 (di bawah support atau −5%)
+- Target 1: 2.181.619 · Target 2: 2.293.396
+- Rasio untung : rugi ke target 1 = 0.46 : 1 (kurang menarik, idealnya ≥ 1,5)
 
 ## 1. Candlestick
 
-Candle hijau (ditutup naik). Badan 9% dari rentang hari ini, sumbu atas 55%, sumbu bawah 36%.
+Candle merah (ditutup turun). Badan 86% dari rentang hari ini, sumbu atas 0%, sumbu bawah 14%.
 
-- ⚪ **Doji** — Badan sangat kecil: pasar ragu, kekuatan beli dan jual seimbang.
-- 🟢 **Morning star** — Merah besar, lalu candle kecil, lalu hijau kuat: pola pembalikan naik.
+- 🔴 **Bearish engulfing** — Badan merah menelan badan hijau sebelumnya: penjual mengambil alih.
 
 ## 2. Volume
 
-- Volume hari ini 89.293 lembar, rata-rata 20 hari 135.299 (**0.66x** rata-rata).
+- Volume hari ini 65.155 lembar, rata-rata 20 hari 125.636 (**0.52x** rata-rata).
 - Volume sepi: pergerakan hari ini kurang meyakinkan.
 - 5 hari terakhir: volume candle hijau 37%, candle merah 63%.
 
 ## 3. Stochastic & Stoch RSI
 
-- Stochastic (14,3,3): %K 15.9, %D 22.9, zona **jenuh jual (oversold)**.
-- Stoch RSI (14,14,3,3): K 16.3, D 19.3, zona **oversold**.
-- K di bawah D: momentum masih turun.
+- Stochastic (14,3,3): %K 16.0, %D 17.4, zona **jenuh jual (oversold)**.
+- Stoch RSI (14,14,3,3): K 18.6, D 16.3, zona **oversold**.
+- Stoch RSI K memotong D ke atas: momentum mulai menguat.
 
 ## 4. Tren (Moving Average)
 
-Tren jangka pendek: **sideways / belum jelas** (MA20 berubah 15.758 dalam 5 hari).
-- Harga di atas MA5 (2.153.506).
-- Harga di bawah MA20 (2.178.581).
-- Harga di bawah MA100 (2.370.354).
+Tren jangka pendek: **sideways / belum jelas** (MA20 berubah 14.337 dalam 5 hari).
+- Harga di bawah MA5 (2.144.272).
+- Harga di bawah MA20 (2.181.619).
+- Harga di bawah MA100 (2.366.819).
 
 ## 5. Bollinger Bands
 
-- Bollinger (20,2): atas 2.271.404, tengah 2.178.581, bawah 2.085.757. Posisi harga 42% dari pita bawah ke atas, lebar pita 8.5%.
+- Bollinger (20,2): atas 2.263.656, tengah 2.181.619, bawah 2.099.581. Posisi harga 20% dari pita bawah ke atas, lebar pita 7.5%.
 
 ## 6. MACD & RSI
 
-- MACD (12,26,9): garis -18956.68, sinyal -18990.23, histogram 33.55.
-- MACD memotong garis sinyal ke atas (bullish cross).
+- MACD (12,26,9): garis -20545.13, sinyal -19301.21, histogram -1243.92.
+- MACD memotong garis sinyal ke bawah (bearish cross).
 - MACD masih di bawah nol: tren menengah masih lemah.
-- RSI (14): 46.9.
+- RSI (14): 43.9.
 
 ## 7. Support & Resistance
 
-- Support 20 hari (low terendah): 2.021.048.
+- Support 20 hari (low terendah): 2.063.300.
 - Resistance 20 hari (high tertinggi): 2.293.396.
-- Resistance terdekat lain: MA20 2.178.581, MA100 2.370.354.
+- Resistance terdekat lain: MA20 2.181.619, MA100 2.366.819.
 
 ## 9. Cara nilai teknikal dihitung
 
 Setiap aspek mulai dari **5** (netral), lalu ditambah atau dikurangi poin di bawah ini, dan dibatasi 0–10. Nilai total = rata-rata berbobot.
 
-**Tren: 4.0/10** (bobot 25%)
+**Tren: 2.0/10** (bobot 25%)
 
 | Kondisi | Poin |
 |---|---|
-| Harga di atas MA5 | +1.00 |
+| Harga di bawah MA5 | -1.00 |
 | Harga di bawah MA20 | -1.50 |
 | Harga di bawah MA100 | -1.50 |
 | MA20 menanjak dalam 5 hari | +1.00 |
 
-**Volume: 5.1/10** (bobot 20%)
+**Volume: 4.0/10** (bobot 20%)
 
 | Kondisi | Poin |
 |---|---|
-| Harga naik dengan volume 0.66x rata-rata 20 hari | +0.66 |
+| Harga turun dengan volume 0.52x rata-rata 20 hari | -0.52 |
 | Volume hijau 5 hari 37% (akumulasi vs distribusi) | -0.52 |
 
-**Stochastic: 5.0/10** (bobot 20%)
+**Stochastic: 7.2/10** (bobot 20%)
 
 | Kondisi | Poin |
 |---|---|
 | Stochastic: K di bawah D | -0.75 |
 | Stochastic oversold (16): peluang pantulan | +0.75 |
-| Stoch RSI: K di bawah D | -0.75 |
-| Stoch RSI oversold (16): peluang pantulan | +0.75 |
+| Stoch RSI: K memotong D ke atas | +1.50 |
+| Stoch RSI oversold (19): peluang pantulan | +0.75 |
 
-**Momentum: 6.0/10** (bobot 20%)
+**Momentum: 1.0/10** (bobot 20%)
 
 | Kondisi | Poin |
 |---|---|
-| MACD di atas garis sinyal | +1.50 |
+| MACD di bawah garis sinyal | -1.50 |
 | MACD di bawah nol | -1.00 |
-| Histogram MACD membaik | +1.00 |
-| RSI 47 di zona lemah (30–50) | -0.50 |
+| Histogram MACD memburuk | -1.00 |
+| RSI 44 di zona lemah (30–50) | -0.50 |
 
-**Candle: 7.1/10** (bobot 15%)
+**Candle: 1.7/10** (bobot 15%)
 
 | Kondisi | Poin |
 |---|---|
-| Badan candle hijau 9% dari rentang | +0.14 |
-| Pola Morning star | +2.00 |
+| Badan candle merah 86% dari rentang | -1.29 |
+| Pola Bearish engulfing | -2.00 |
 
 
 _Laporan ini dibuat otomatis dari aturan teknikal sederhana. Bukan rekomendasi beli atau jual; selalu kombinasikan dengan analisa sendiri dan manajemen risiko._

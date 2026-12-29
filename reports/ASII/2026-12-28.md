@@ -6,7 +6,7 @@
 
 | Open | High | Low | Close | Perubahan | Volume |
 |---|---|---|---|---|---|
-| 5.650 | 5.675 | 5.600 | **5.675** | +25 (+0.44%) | 15.386.400 |
+| 5.650 | 5.675 | 5.600 | **5.675** | +25 (+0.44%) | 15.236.000 |
 
 ### 🟡 Keputusan teknikal: **PANTAU** — nilai total **7.0/10**
 
@@ -35,7 +35,7 @@ Candle hijau (ditutup naik). Badan 33% dari rentang hari ini, sumbu atas 0%, sum
 
 ## 2. Volume
 
-- Volume hari ini 15.386.400 lembar, rata-rata 20 hari 34.137.740 (**0.45x** rata-rata).
+- Volume hari ini 15.236.000 lembar, rata-rata 20 hari 34.130.220 (**0.45x** rata-rata).
 - Volume sepi: pergerakan hari ini kurang meyakinkan.
 - 5 hari terakhir: volume candle hijau 72%, candle merah 28%.
 
@@ -74,7 +74,7 @@ Tren jangka pendek: **naik** (MA20 berubah 40 dalam 5 hari).
 
 | PER | PBV | ROE | DER | Margin laba | Pendapatan YoY | Laba YoY | Kapitalisasi |
 |---|---|---|---|---|---|---|---|
-| 7.6 | 0.95 | 11.6% | 0.39x | 9.2% | 6.4% | 5.7% | 225.23 T |
+| 7.4 | 0.92 | 11.6% | 0.39x | 9.2% | 6.4% | 5.7% | 218.28 T |
 
 Laporan laba rugi per kuartal (miliar Rp):
 
@@ -88,8 +88,8 @@ Laporan laba rugi per kuartal (miliar Rp):
 
 | Kondisi | Poin |
 |---|---|
-| PER 7.6x: murah | +1.00 |
-| PBV 0.95x: di bawah nilai buku | +0.75 |
+| PER 7.4x: murah | +1.00 |
+| PBV 0.92x: di bawah nilai buku | +0.75 |
 | ROE 12%: cukup | +0.50 |
 | DER 0.39x: utang rendah | +0.75 |
 | Pendapatan tumbuh +6% YoY | +0.26 |
