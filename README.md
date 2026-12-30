@@ -9,29 +9,29 @@ Analisa teknikal otomatis untuk saham Bursa Efek Indonesia. Setiap hari bursa, G
 <!-- RINGKASAN:START -->
 | Saham | Tanggal | Close | Perubahan | Tren | Volume | Stoch | Momentum | Candle | Total | Keputusan | Fundamental |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [PWON](reports/PWON/latest.md) | 2026-12-28 | 318 | +1.92% | 10.0 | 6.5 | 8.0 | 6.5 | 6.5 | **7.7** | 🟢 BELI | 7.2 Kuat |
-| [ASII](reports/ASII/latest.md) | 2026-12-28 | 5.675 | +0.44% | 10.0 | 6.3 | 6.5 | 6.5 | 4.0 | **7.0** | 🟡 PANTAU | 8.4 Kuat |
-| [BBRI](reports/BBRI/latest.md) | 2026-12-28 | 2.980 | -0.33% | 0.0 | 3.5 | 4.2 | 3.0 | 3.5 | **2.7** | 🔴 HINDARI | 9.0 Kuat |
-| [BRIS](reports/BRIS/latest.md) | 2026-12-28 | 1.045 | -0.48% | 0.0 | 5.8 | 3.5 | 1.0 | 3.9 | **2.6** | 🔴 HINDARI | 9.7 Kuat |
+| [BBRI](reports/BBRI/latest.md) | 2026-12-29 | 3.040 | +2.01% | 5.0 | 4.8 | 7.2 | 7.5 | 6.1 | **6.1** | 🟡 PANTAU | 9.0 Kuat |
+| [PWON](reports/PWON/latest.md) | 2026-12-29 | 314 | -1.26% | 8.0 | 4.1 | 6.5 | 4.5 | 2.2 | **5.3** | ⚪ TUNGGU | 7.2 Kuat |
+| [ASII](reports/ASII/latest.md) | 2026-12-29 | 5.500 | -3.08% | 5.0 | 4.4 | 2.0 | 3.0 | 4.8 | **3.9** | 🔴 HINDARI | 8.4 Kuat |
+| [BRIS](reports/BRIS/latest.md) | 2026-12-29 | 1.050 | +0.48% | 0.0 | 5.8 | 4.2 | 3.0 | 5.2 | **3.4** | 🔴 HINDARI | 9.7 Kuat |
 <!-- RINGKASAN:END -->
 
 ## Rekomendasi teknikal
 
 <!-- REKOMENDASI:START -->
-10 nilai teknikal tertinggi dari 81 saham likuid yang dipindai (2026-12-28). Hasil aturan mekanis, bukan rekomendasi investasi.
+10 nilai teknikal tertinggi dari 81 saham likuid yang dipindai (2026-12-29). Hasil aturan mekanis, bukan rekomendasi investasi.
 
 | # | Saham | Close | Perubahan | Total | Keputusan | Tren | Volume | Stoch | Momentum | Candle |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **PWON** | 318 | +1.92% | **7.7** | 🟢 BELI | 10.0 | 6.5 | 8.0 | 6.5 | 6.5 |
-| 2 | **BBCA** | 6.000 | +0.84% | **7.5** | 🟢 BELI | 10.0 | 7.6 | 6.5 | 6.5 | 5.5 |
-| 3 | **DOID** | 181 | +2.84% | **7.1** | 🟢 BELI | 7.0 | 9.2 | 8.0 | 7.5 | 2.6 |
-| 4 | **SRTG** | 1.795 | +1.41% | **7.0** | 🟢 BELI | 10.0 | 8.0 | 0.5 | 9.5 | 6.1 |
-| 5 | **ASII** | 5.675 | +0.44% | **7.0** | 🟡 PANTAU | 10.0 | 6.3 | 6.5 | 6.5 | 4.0 |
-| 6 | **PGAS** | 1.575 | +0.64% | **6.8** | 🟡 PANTAU | 7.0 | 6.4 | 6.5 | 6.5 | 8.0 |
-| 7 | **TOWR** | 372 | +2.76% | **6.5** | 🟡 PANTAU | 5.0 | 8.7 | 5.8 | 7.5 | 5.8 |
-| 8 | **KLBF** | 785 | +1.29% | **6.5** | 🟡 PANTAU | 8.0 | 6.7 | 6.5 | 4.5 | 6.5 |
-| 9 | **BMRI** | 3.970 | +0.51% | **6.5** | 🟡 PANTAU | 5.0 | 7.5 | 5.0 | 9.5 | 5.4 |
-| 10 | **INDF** | 7.300 | +0.69% | **6.2** | 🟡 PANTAU | 7.0 | 6.5 | 3.5 | 6.5 | 7.6 |
+| 1 | **HMSP** | 685 | +1.48% | **7.5** | 🟢 BELI | 10.0 | 5.8 | 6.5 | 6.5 | 8.2 |
+| 2 | **MYOR** | 1.500 | +1.69% | **7.3** | 🟢 BELI | 8.0 | 6.2 | 6.5 | 6.5 | 10.0 |
+| 3 | **ACES** | 378 | +2.16% | **7.1** | 🟢 BELI | 10.0 | 5.7 | 3.5 | 7.5 | 8.2 |
+| 4 | **EXCL** | 1.860 | +4.49% | **7.0** | 🟢 BELI | 7.0 | 5.8 | 8.0 | 6.5 | 8.0 |
+| 5 | **BMRI** | 4.000 | +0.76% | **6.6** | 🟡 PANTAU | 5.0 | 7.8 | 5.0 | 9.5 | 6.1 |
+| 6 | **ICBP** | 7.025 | +2.18% | **6.4** | 🟡 PANTAU | 5.0 | 6.5 | 6.5 | 6.5 | 8.1 |
+| 7 | **AKRA** | 1.240 | +1.64% | **6.4** | 🟡 PANTAU | 5.0 | 7.9 | 5.8 | 7.5 | 5.9 |
+| 8 | **KLBF** | 780 | -0.64% | **6.3** | 🟡 PANTAU | 8.0 | 4.8 | 6.5 | 6.5 | 4.9 |
+| 9 | **INCO** | 3.600 | +1.41% | **6.3** | 🟡 PANTAU | 4.0 | 6.2 | 6.5 | 7.5 | 8.2 |
+| 10 | **BBCA** | 5.975 | -0.42% | **6.3** | 🟡 PANTAU | 8.0 | 6.4 | 6.5 | 6.5 | 2.5 |
 
 ### Setup day trade
 
@@ -39,17 +39,21 @@ Saham likuid yang cocok dengan aturan setup harian, diurutkan dari nilai transak
 
 | Saham | Close | Perubahan | Setup | Transaksi/hari | MA20 | RSI |
 |---|---|---|---|---|---|---|
-| **ADMR** | 1.025 | -0.49% | Oversold (RSI < 30) | Rp 28.7 M | 1.115 | 29.4 |
-| **JPFA** | 1.255 | -1.95% | Oversold (RSI < 30) | Rp 27.2 M | 1.368 | 26.5 |
-| **UNVR** | 1.385 | +0.36% | Oversold (RSI < 30), Pantulan oversold | Rp 25.5 M | 1.545 | 29.6 |
-| **MTEL** | 206 | -3.74% | Oversold (RSI < 30) | Rp 23.8 M | 238 | 22.7 |
-| **KLBF** | 785 | +1.29% | Kembali di atas MA20 | Rp 22.3 M | 781 | 53.0 |
-| **TAPG** | 1.710 | +1.48% | Kembali di atas MA20 | Rp 11.9 M | 1.699 | 48.1 |
-| **PWON** | 318 | +1.92% | Kembali di atas MA20 | Rp 10.6 M | 314 | 59.2 |
-| **TOWR** | 372 | +2.76% | Kembali di atas MA20 | Rp 8.7 M | 364 | 53.9 |
-| **MAPI** | 920 | +2.79% | Oversold (RSI < 30), Pantulan oversold | Rp 8.5 M | 984 | 29.7 |
-| **BSDE** | 376 | -0.53% | Oversold (RSI < 30) | Rp 6.9 M | 407 | 25.9 |
-| **SRTG** | 1.795 | +1.41% | Breakout 20 hari | Rp 5.5 M | 1.726 | 61.5 |
+| **BBRI** | 3.040 | +2.01% | Kembali di atas MA20 | Rp 593.2 M | 3.001 | 54.7 |
+| **AADI** | 8.450 | -6.89% | Oversold (RSI < 30) | Rp 132.3 M | 9.451 | 29.8 |
+| **ISAT** | 1.400 | +1.45% | Kembali di atas MA20 | Rp 43.7 M | 1.397 | 47.5 |
+| **ADMR** | 955 | -6.83% | Oversold (RSI < 30) | Rp 30.8 M | 1.105 | 22.8 |
+| **AKRA** | 1.240 | +1.64% | Kembali di atas MA20 | Rp 26.9 M | 1.229 | 50.2 |
+| **EXCL** | 1.860 | +4.49% | Kembali di atas MA20 | Rp 26.0 M | 1.838 | 55.3 |
+| **JPFA** | 1.245 | -0.80% | Oversold (RSI < 30) | Rp 25.8 M | 1.358 | 25.6 |
+| **INDY** | 1.305 | -6.79% | Oversold (RSI < 30) | Rp 25.2 M | 1.514 | 28.8 |
+| **UNVR** | 1.425 | +2.89% | Pantulan oversold | Rp 24.6 M | 1.533 | 37.9 |
+| **MTEL** | 216 | +4.85% | Pantulan oversold | Rp 24.0 M | 236 | 30.7 |
+| **NCKL** | 630 | -4.55% | Oversold (RSI < 30) | Rp 21.2 M | 694 | 24.8 |
+| **HMSP** | 685 | +1.48% | Kembali di atas MA20 | Rp 9.5 M | 678 | 54.7 |
+| **MAPI** | 905 | -1.63% | Oversold (RSI < 30) | Rp 8.7 M | 978 | 27.9 |
+| **BSDE** | 376 | +0.00% | Oversold (RSI < 30) | Rp 6.9 M | 402 | 25.9 |
+| **MYOR** | 1.500 | +1.69% | Kembali di atas MA20 | Rp 5.5 M | 1.498 | 52.2 |
 <!-- REKOMENDASI:END -->
 
 Setiap hari bursa, semua saham di `universe.txt` (±85 saham likuid) dinilai dengan aturan yang sama. Saham dengan rata-rata transaksi di bawah Rp 5 miliar/hari dilewati. Daftar lengkap dan alasannya ada di tab **Rekomendasi** di dashboard. Ubah daftar saham di `universe.txt` dan batas likuiditas di `screener.py`.

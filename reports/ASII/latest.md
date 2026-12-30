@@ -1,4 +1,4 @@
-# Analisa harian ASII — 2026-12-28
+# Analisa harian ASII — 2026-12-29
 
 ![grafik](../../charts/ASII/latest.png)
 
@@ -6,67 +6,68 @@
 
 | Open | High | Low | Close | Perubahan | Volume |
 |---|---|---|---|---|---|
-| 5.650 | 5.675 | 5.600 | **5.675** | +25 (+0.44%) | 15.236.000 |
+| 5.625 | 5.650 | 5.400 | **5.500** | -175 (-3.08%) | 28.206.900 |
 
-### 🟡 Keputusan teknikal: **PANTAU** — nilai total **7.0/10**
+### 🔴 Keputusan teknikal: **HINDARI** — nilai total **3.9/10**
 
-Cukup positif, tetapi belum kuat. Tunggu konfirmasi candle/volume berikutnya.
+Mayoritas indikator searah turun. Bagi yang memegang, pertimbangkan batas rugi.
 
 | Aspek | Nilai | |
 |---|---|---|
-| Tren | **10.0**/10 | `██████████` |
-| Volume | **6.3**/10 | `██████░░░░` |
-| Stochastic | **6.5**/10 | `██████░░░░` |
-| Momentum | **6.5**/10 | `██████░░░░` |
-| Candle | **4.0**/10 | `████░░░░░░` |
+| Tren | **5.0**/10 | `█████░░░░░` |
+| Volume | **4.4**/10 | `████░░░░░░` |
+| Stochastic | **2.0**/10 | `██░░░░░░░░` |
+| Momentum | **3.0**/10 | `███░░░░░░░` |
+| Candle | **4.8**/10 | `█████░░░░░` |
 
 **Level harga (otomatis):**
 
-- Support 20 hari: 5.450 · Resistance 20 hari: 5.900
-- Batas rugi (stop loss): 5.391 (di bawah support atau −5%)
-- Target 1: 5.900 · Target 2: 5.833
-- Rasio untung : rugi ke target 1 = 0.79 : 1 (kurang menarik, idealnya ≥ 1,5)
+- Support 20 hari: 5.400 · Resistance 20 hari: 5.900
+- Batas rugi (stop loss): 5.225 (di bawah support atau −5%)
+- Target 1: 5.635 · Target 2: 5.900
+- Rasio untung : rugi ke target 1 = 0.49 : 1 (kurang menarik, idealnya ≥ 1,5)
 
 ## 1. Candlestick
 
-Candle hijau (ditutup naik). Badan 33% dari rentang hari ini, sumbu atas 0%, sumbu bawah 67%.
+Candle merah (ditutup turun). Badan 50% dari rentang hari ini, sumbu atas 10%, sumbu bawah 40%.
 
-- 🔴 **Hanging man** — Bentuk seperti hammer tetapi muncul setelah tren naik: tanda awal tekanan jual.
+- Tidak ada pola candle khusus yang terdeteksi.
 
 ## 2. Volume
 
-- Volume hari ini 15.236.000 lembar, rata-rata 20 hari 34.130.220 (**0.45x** rata-rata).
-- Volume sepi: pergerakan hari ini kurang meyakinkan.
-- 5 hari terakhir: volume candle hijau 72%, candle merah 28%.
+- Volume hari ini 28.206.900 lembar, rata-rata 20 hari 34.280.295 (**0.82x** rata-rata).
+- Volume normal.
+- 5 hari terakhir: volume candle hijau 57%, candle merah 43%.
 
 ## 3. Stochastic & Stoch RSI
 
-- Stochastic (14,3,3): %K 63.9, %D 54.0, zona **tengah**.
-- Stoch RSI (14,14,3,3): K 53.4, D 40.1, zona **tengah**.
-- K di atas D: momentum masih naik.
+- Stochastic (14,3,3): %K 56.7, %D 58.4, zona **tengah**.
+- %K memotong %D ke bawah.
+- Stoch RSI (14,14,3,3): K 44.0, D 45.7, zona **tengah**.
+- Stoch RSI K memotong D ke bawah: momentum mulai melemah.
 
 ## 4. Tren (Moving Average)
 
-Tren jangka pendek: **naik** (MA20 berubah 40 dalam 5 hari).
-- Harga di atas MA5 (5.635).
-- Harga di atas MA20 (5.648).
-- Harga di atas MA100 (5.050).
+Tren jangka pendek: **sideways / belum jelas** (MA20 berubah 12 dalam 5 hari).
+- Harga di bawah MA5 (5.615).
+- Harga di bawah MA20 (5.635).
+- Harga di atas MA100 (5.055).
 
 ## 5. Bollinger Bands
 
-- Bollinger (20,2): atas 5.833, tengah 5.648, bawah 5.462. Posisi harga 57% dari pita bawah ke atas, lebar pita 6.6%.
+- Bollinger (20,2): atas 5.824, tengah 5.635, bawah 5.446. Posisi harga 14% dari pita bawah ke atas, lebar pita 6.7%.
 
 ## 6. MACD & RSI
 
-- MACD (12,26,9): garis 73.47, sinyal 93.85, histogram -20.38.
-- Histogram membaik dibanding kemarin: tekanan turun berkurang / tekanan naik bertambah.
-- RSI (14): 57.2.
+- MACD (12,26,9): garis 58.72, sinyal 86.82, histogram -28.10.
+- Histogram memburuk dibanding kemarin.
+- RSI (14): 48.4.
 
 ## 7. Support & Resistance
 
-- Support 20 hari (low terendah): 5.450.
+- Support 20 hari (low terendah): 5.400.
 - Resistance 20 hari (high tertinggi): 5.900.
-- Resistance terdekat lain: MA20 5.648, MA100 5.050.
+- Resistance terdekat lain: MA20 5.635, MA100 5.055.
 
 ## 8. Fundamental (laporan keuangan)
 
@@ -74,7 +75,7 @@ Tren jangka pendek: **naik** (MA20 berubah 40 dalam 5 hari).
 
 | PER | PBV | ROE | DER | Margin laba | Pendapatan YoY | Laba YoY | Kapitalisasi |
 |---|---|---|---|---|---|---|---|
-| 7.4 | 0.92 | 11.6% | 0.39x | 9.2% | 6.4% | 5.7% | 218.28 T |
+| 7.4 | 0.92 | 11.6% | 0.39x | 9.2% | 6.4% | 5.7% | 219.27 T |
 
 Laporan laba rugi per kuartal (miliar Rp):
 
@@ -101,45 +102,44 @@ _Sumber: Yahoo Finance. Untuk keputusan penting, cocokkan dengan laporan resmi d
 
 Setiap aspek mulai dari **5** (netral), lalu ditambah atau dikurangi poin di bawah ini, dan dibatasi 0–10. Nilai total = rata-rata berbobot.
 
-**Tren: 10.0/10** (bobot 25%)
+**Tren: 5.0/10** (bobot 25%)
 
 | Kondisi | Poin |
 |---|---|
-| Harga di atas MA5 | +1.00 |
-| Harga di atas MA20 | +1.50 |
+| Harga di bawah MA5 | -1.00 |
+| Harga di bawah MA20 | -1.50 |
 | Harga di atas MA100 | +1.50 |
 | MA20 menanjak dalam 5 hari | +1.00 |
 
-**Volume: 6.3/10** (bobot 20%)
+**Volume: 4.4/10** (bobot 20%)
 
 | Kondisi | Poin |
 |---|---|
-| Harga naik dengan volume 0.45x rata-rata 20 hari | +0.45 |
-| Volume hijau 5 hari 72% (akumulasi vs distribusi) | +0.87 |
+| Harga turun dengan volume 0.82x rata-rata 20 hari | -0.82 |
+| Volume hijau 5 hari 57% (akumulasi vs distribusi) | +0.26 |
 
-**Stochastic: 6.5/10** (bobot 20%)
+**Stochastic: 2.0/10** (bobot 20%)
 
 | Kondisi | Poin |
 |---|---|
-| Stochastic: K di atas D | +0.75 |
-| Stoch RSI: K di atas D | +0.75 |
+| Stochastic: K memotong D ke bawah | -1.50 |
+| Stoch RSI: K memotong D ke bawah | -1.50 |
 
-**Momentum: 6.5/10** (bobot 20%)
+**Momentum: 3.0/10** (bobot 20%)
 
 | Kondisi | Poin |
 |---|---|
 | MACD di bawah garis sinyal | -1.50 |
 | MACD di atas nol | +1.00 |
-| Histogram MACD membaik | +1.00 |
-| RSI 57 di zona kuat (50–70) | +1.00 |
+| Histogram MACD memburuk | -1.00 |
+| RSI 48 di zona lemah (30–50) | -0.50 |
 
-**Candle: 4.0/10** (bobot 15%)
+**Candle: 4.8/10** (bobot 15%)
 
 | Kondisi | Poin |
 |---|---|
-| Badan candle hijau 33% dari rentang | +0.50 |
+| Badan candle merah 50% dari rentang | -0.75 |
 | Sumbu bawah lebih panjang: ada penolakan harga rendah | +0.50 |
-| Pola Hanging man | -2.00 |
 
 
 _Laporan ini dibuat otomatis dari aturan teknikal sederhana. Bukan rekomendasi beli atau jual; selalu kombinasikan dengan analisa sendiri dan manajemen risiko._
